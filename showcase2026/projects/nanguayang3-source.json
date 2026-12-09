@@ -1,0 +1,13 @@
+{
+  "login": "nanguayang3-source",
+  "author": "Yang xiaotong",
+  "name": "灰域俱乐部——三角洲行动陪玩点单平台",
+  "description": "以三角洲行动为主题的电竞陪玩点单平台，集俱乐部选择、陪玩服务、自助点单、订单管理和虚拟钱包于一体。",
+  "github": "https://github.com/nanguayang3-source/portfoilio2",
+  "demo": "https://nanguayang3-source.github.io/portfoilio2/",
+  "images": [
+    "images/nanguayang3-source-01.jpg",
+    "images/nanguayang3-source-02.jpg",
+    "images/nanguayang3-source-03.jpg"
+  ]
+}
