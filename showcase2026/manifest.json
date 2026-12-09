@@ -1,1 +1,278 @@
-[]
+[
+  {
+    "login": "96547",
+    "author": "Yan chen",
+    "name": "性价比购物管家",
+    "description": "货比三家和拿优惠券秘籍",
+    "github": "https://github.com/96547/wangzhan",
+    "demo": "https://shopping-guide-96547.nicebutton17.chatgpt.site/",
+    "images": [
+      "images/96547-01.jpg",
+      "images/96547-02.png",
+      "images/96547-03.png"
+    ]
+  },
+  {
+    "login": "ABE9-mix",
+    "author": "Jiang keyu",
+    "name": "Juke",
+    "description": "尝试一种自由的背景音乐体验：为居家、餐厅、酒吧生成随氛围变化的爵士乐，可融入环境系统，也可即时互动演奏。",
+    "github": "https://github.com/ABE9-mix/jazzamb-v3",
+    "demo": "",
+    "images": [
+      "images/ABE9-mix-01.jpg",
+      "images/ABE9-mix-02.jpg",
+      "images/ABE9-mix-03.jpg"
+    ]
+  },
+  {
+    "login": "blairlily2006-glitch",
+    "author": "Tong ziwei",
+    "name": "palette",
+    "description": "解决调色难题，输入目标色，得到对应的基础色配比方案。",
+    "github": "https://github.com/blairlily2006-glitch/Palette",
+    "demo": "https://palettes.blairlily2006.workers.dev/",
+    "images": [
+      "images/blairlily2006-glitch-01.png",
+      "images/blairlily2006-glitch-02.png",
+      "images/blairlily2006-glitch-03.png"
+    ]
+  },
+  {
+    "login": "canchuang",
+    "author": "Yan xihe",
+    "name": "LUCID · 把想法理清一点",
+    "description": "写下困扰，分清事实、感受与推测，找到下一步；提供可直接体验的网页测试版。",
+    "github": "https://github.com/canchuang/LUCID",
+    "demo": "https://portfolio-redesign--yanxihe-desgin.netlify.app/lucid/",
+    "images": [
+      "images/canchuang-01.png",
+      "images/canchuang-02.png",
+      "images/canchuang-03.png"
+    ]
+  },
+  {
+    "login": "D10mIN",
+    "author": "Mi chenwei",
+    "name": "Vamos 西语冒险",
+    "description": "用闯关路线学西语，从字母发音和听辨练习一路走到马德里的日常情景。",
+    "github": "https://github.com/D10mIN/2222",
+    "demo": "",
+    "images": [
+      "images/D10mIN-01.jpg",
+      "images/D10mIN-02.jpg",
+      "images/D10mIN-03.jpg"
+    ]
+  },
+  {
+    "login": "feixinyi961-ux",
+    "author": "Fei xinyi",
+    "name": "草木纪·Flora Atlas",
+    "description": "让你叫得出身边草木的名字",
+    "github": "https://github.com/feixinyi961-ux/Flora-Atlas",
+    "demo": "https://feixinyi961-ux.github.io/Flora-Atlas/",
+    "images": [
+      "images/feixinyi961-ux-01.jpg",
+      "images/feixinyi961-ux-02.jpg"
+    ]
+  },
+  {
+    "login": "kemeicheng3-jpg",
+    "author": "Ke meicheng",
+    "name": "到期清单",
+    "description": "集中记录证件、车险、订阅等事项的到期日，通过倒计时和日历查看哪些事要优先处理。",
+    "github": "https://github.com/kemeicheng3-jpg/expiry-list",
+    "demo": "https://kemeicheng3-jpg.github.io/expiry-list/dist/",
+    "images": [
+      "images/kemeicheng3-jpg-01.jpg"
+    ]
+  },
+  {
+    "login": "kk-185",
+    "author": "Zhou xihao",
+    "name": "DayForge · 日光旅人",
+    "description": "记录每次训练的动作和组数，完成训练获得积分，化为旅人挑战副本的回合。",
+    "github": "https://github.com/kk-185/DayForge",
+    "demo": "https://dayforge-fitness.pages.dev/",
+    "images": [
+      "images/kk-185-01.jpg",
+      "images/kk-185-02.jpg",
+      "images/kk-185-03.jpg"
+    ]
+  },
+  {
+    "login": "lxy060807",
+    "author": "Liang xiaoyu",
+    "name": "西湖光景",
+    "description": "用三维西湖地图结合天气和位置，发现附近适合拍照的打卡点并规划到达路线。",
+    "github": "https://github.com/lxy060807/portfolio",
+    "demo": "https://lxy060807.github.io/portfolio/westlake-3d/checkin.html?nearby=1&v=origin-search",
+    "images": [
+      "images/lxy060807-01.jpg",
+      "images/lxy060807-02.jpg",
+      "images/lxy060807-03.png"
+    ]
+  },
+  {
+    "login": "Maltodextrin27",
+    "author": "Zhou hongyu",
+    "name": "知啾",
+    "description": "看图识鸟挑战加图鉴收集，三分钟认识杭州常见的 119 种鸟类。",
+    "github": "https://github.com/Maltodextrin27/zhijiu",
+    "demo": "https://zhijiu.pages.dev/",
+    "images": [
+      "images/Maltodextrin27-01.png",
+      "images/Maltodextrin27-02.png",
+      "images/Maltodextrin27-03.png"
+    ]
+  },
+  {
+    "login": "miningly",
+    "author": "Deng kangjie",
+    "name": "西湖食迹",
+    "description": "在杭州西湖区的街道地图上探索 157 家餐馆，搜索想吃的店，查看详情并记录自己的美食足迹。",
+    "github": "https://github.com/miningly/west-lake-food-map",
+    "demo": "https://west-lake-food-map.pages.dev/",
+    "images": [
+      "images/miningly-01.jpg",
+      "images/miningly-02.jpg",
+      "images/miningly-03.jpg"
+    ]
+  },
+  {
+    "login": "nanguayang3-source",
+    "author": "Yang xiaotong",
+    "name": "灰域俱乐部——三角洲行动陪玩点单平台",
+    "description": "以三角洲行动为主题的电竞陪玩点单平台，集俱乐部选择、陪玩服务、自助点单、订单管理和虚拟钱包于一体。",
+    "github": "https://github.com/nanguayang3-source/portfoilio2",
+    "demo": "https://nanguayang3-source.github.io/portfoilio2/",
+    "images": [
+      "images/nanguayang3-source-01.jpg",
+      "images/nanguayang3-source-02.jpg",
+      "images/nanguayang3-source-03.jpg"
+    ]
+  },
+  {
+    "login": "niana3584",
+    "author": "Xiao yin",
+    "name": "铺算｜门店投资测算与招商演示系统",
+    "description": "面向连锁品牌与潜在加盟商，通过实时投资测算、经营情景对比和交互式报告，帮助双方评估开店成本与经营风险。",
+    "github": "https://github.com/niana3584/pusuan-demo",
+    "demo": "https://niana3584.github.io/pusuan-demo/",
+    "images": [
+      "images/niana3584-01.png",
+      "images/niana3584-02.png",
+      "images/niana3584-03.png"
+    ]
+  },
+  {
+    "login": "QIhai728",
+    "author": "Sun xinyu",
+    "name": "叠叠有方",
+    "description": "一款通过手势跟练和独立练习，教你叠短袖 T 恤的微信小游戏。",
+    "github": "https://github.com/QIhai728/Fold-by-Fold",
+    "demo": "https://qihai728.github.io/Fold-by-Fold/",
+    "images": [
+      "images/QIhai728-01.jpg",
+      "images/QIhai728-02.jpg",
+      "images/QIhai728-03.jpg"
+    ]
+  },
+  {
+    "login": "toki37644",
+    "author": "Jiang chenxi",
+    "name": "我的圣诞树",
+    "description": "擦开窗霜，进入一间温暖的 3D 圣诞小屋，点击树、礼物和桌面，你可以装扮你的圣诞树，分享给你的朋友，让朋友在你的圣诞树上留下祝福。",
+    "github": "https://github.com/toki37644/christmas-tree",
+    "demo": "",
+    "images": [
+      "images/toki37644-01.jpg",
+      "images/toki37644-02.jpg"
+    ]
+  },
+  {
+    "login": "wangyizhe518",
+    "author": "Wang yizhe",
+    "name": "CinePalette-Lab",
+    "description": "《同色银幕·电影色卡实验室》在浏览器本地从照片提取五种主色，按色彩相似度展示匹配的电影海报及其色卡。",
+    "github": "https://github.com/wangyizhe518/CinePalette-Lab",
+    "demo": "https://wangyizhe518.github.io/CinePalette-Lab/",
+    "images": [
+      "images/wangyizhe518-01.png"
+    ]
+  },
+  {
+    "login": "wery-oo",
+    "author": "Wang yu",
+    "name": "GeoStudio",
+    "description": "在地图上框选地形或选取行政区，生成可编辑、可导出的三维地形与岩层剖面。",
+    "github": "https://github.com/wery-oo/Geo-texture-system",
+    "demo": "https://geostudio-dqu.pages.dev/",
+    "images": [
+      "images/wery-oo-01.jpg"
+    ]
+  },
+  {
+    "login": "whe701714-hash",
+    "author": "Chen gaoziyue",
+    "name": "Icon Studio",
+    "description": "上传一组 SVG 参考图标，按同套风格生成新的线性或双色图标，并预览不同尺寸和背景下的效果。",
+    "github": "https://github.com/whe701714-hash/Icon-Studio",
+    "demo": "https://whe701714-hash.github.io/Icon-Studio/docs/",
+    "images": [
+      "images/whe701714-hash-01.jpg",
+      "images/whe701714-hash-02.jpg"
+    ]
+  },
+  {
+    "login": "woaichixiangcaiOvO",
+    "author": "Wang haoxuan",
+    "name": "钱塘滨和花园小程序",
+    "description": "居民可以在微信里报修、查看社区通知和发起邻里互助，物业和维修人员也能在同一小程序里跟进处理进度。",
+    "github": "https://github.com/woaichixiangcaiOvO/binhe-garden-miniprogram",
+    "demo": "",
+    "images": [
+      "images/woaichixiangcaiOvO-01.jpg",
+      "images/woaichixiangcaiOvO-02.jpg",
+      "images/woaichixiangcaiOvO-03.jpg"
+    ]
+  },
+  {
+    "login": "YDSZ001",
+    "author": "Zhou ying",
+    "name": "今天去哪里",
+    "description": "一款按空闲时间推荐活动的小程序网页原型，选好时长就能抽签决定今天去哪儿，不合心意还可以重抽。",
+    "github": "https://github.com/YDSZ001/think",
+    "demo": "https://ydsz001.github.io/think/",
+    "images": [
+      "images/YDSZ001-01.jpg",
+      "images/YDSZ001-02.jpg",
+      "images/YDSZ001-03.jpg"
+    ]
+  },
+  {
+    "login": "zqcccc-ART",
+    "author": "Zhu qincun",
+    "name": "doll 的手账",
+    "description": "一本可以给娃娃试穿衣服、布置小屋和记录搭配的互动手账。",
+    "github": "https://github.com/zqcccc-ART/dollzqc",
+    "demo": "https://zqcccc-art.github.io/dollzqc/",
+    "images": [
+      "images/zqcccc-ART-01.jpg",
+      "images/zqcccc-ART-02.jpg",
+      "images/zqcccc-ART-03.jpg"
+    ]
+  },
+  {
+    "login": "zyb051024-ai",
+    "author": "Zheng yibin",
+    "name": "先摆为敬",
+    "description": "按实测尺寸试摆桌面和床边物件，提前看清放不放得下，再生成改造清单。",
+    "github": "https://github.com/zyb051024-ai/xian-bai-wei-jing",
+    "demo": "https://xian-bai-wei-jing.netlify.app/",
+    "images": [
+      "images/zyb051024-ai-01.jpg",
+      "images/zyb051024-ai-02.jpg"
+    ]
+  }
+]
